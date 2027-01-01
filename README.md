@@ -2,7 +2,7 @@
 
 **Full Stack Engineer | Web & Mobile Application Developer**
 
-4+ years of experience designing, building, and deploying production web applications, cross-platform mobile apps, backend APIs, admin consoles, and enterprise operational systems across EdTech, retail SaaS, and enterprise automation.
+5+ years of experience designing, building, and deploying production web applications, cross-platform mobile apps, backend APIs, admin consoles, and enterprise operational systems across EdTech, retail SaaS, and enterprise automation.
 
 > Because most production work is delivered under private or client engagements, the repositories linked below are **documentation-only public showcases** covering architecture, engineering challenges, workflows, and verified outcomes—without proprietary source code or confidential data.
 
