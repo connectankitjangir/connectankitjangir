@@ -4,7 +4,7 @@
 
 5+ years of experience designing, building, and deploying production web applications, cross-platform mobile apps, backend APIs, admin consoles, and enterprise operational systems across EdTech, retail SaaS, and enterprise automation.
 
-> Because most production work is delivered under private or client engagements, the repositories linked below are **documentation-only public showcases** covering architecture, engineering challenges, workflows, and verified outcomes—without proprietary source code or confidential data.
+> Because most production work is delivered under private or client engagements, the repositories linked below are **documentation-only public showcases** covering architecture, engineering challenges, workflows, and verified outcomesâ€”without proprietary source code or confidential data.
 
 ---
 
@@ -13,8 +13,8 @@
 | Repository | Domain | Highlights | Live Site |
 | :--- | :--- | :--- | :--- |
 | **[learningera-platform-showcase](https://github.com/connectankitjangir/learningera-platform-showcase)** | EdTech Ecosystem | Four-layer platform serving **25,000+ users**: Next.js 15 / React 19 / TypeScript web, Django 5 / DRF API, Flutter student app, and Flutter superadmin console with typing simulators, shorthand, AI descriptive evaluation, Razorpay, Bunny CDN, and PostHog analytics | [learningera.in](https://learningera.in) |
-| **[retobiz-product-showcase](https://github.com/connectankitjangir/retobiz-product-showcase)** | Retail SaaS Suite | Connected product family on a Django backend serving **100+ business owners**: **POS** (offline-first counter billing), **BAZ** (connected barcode/GST billing, FIFO batch/expiry, AI invoice scan, 11-permission RBAC), and **Social** (shop pages, QR opt-ins, WhatsApp campaigns) | — |
-| **[scheme-management-showcase](https://github.com/connectankitjangir/scheme-management-showcase)** | Enterprise Automation | Private CPS onboarding & scheme administration platform (Nilkamal); reduced eligibility processing from **2 staff × ~1 month** to **under 5 minutes** with maker-checker governance and RBAC | — |
+| **[retobiz-product-showcase](https://github.com/connectankitjangir/retobiz-product-showcase)** | Retail SaaS Suite | Connected product family on a Django backend serving **100+ business owners**: **POS** (offline-first counter billing), **BAS** — Business Analytics Software (connected barcode/GST billing, FIFO batch/expiry, AI invoice scan, 11-permission RBAC), and **Social** (shop pages, QR opt-ins, WhatsApp campaigns) | â€” |
+| **[scheme-management-showcase](https://github.com/connectankitjangir/scheme-management-showcase)** | Enterprise Automation | Private CPS onboarding & scheme administration platform (Nilkamal); reduced eligibility processing from **2 staff Ã— ~1 month** to **under 5 minutes** with maker-checker governance and RBAC | â€” |
 | **[trackntrace-showcase](https://github.com/connectankitjangir/trackntrace-showcase)** | Asset & Facility Ops | Preventive maintenance tracking platform (Ginete Corp) serving **1,000+ users** across hotels and residential societies with schedules, task tracking, service history, and role-based dashboards | [trackntracepro.com](https://trackntracepro.com) |
 
 ---
@@ -48,10 +48,10 @@
 
 ## Education & Certifications
 
-- **Master of Computer Applications (MCA)** — IGNOU
-- **Bachelor of Science (B.Sc.)** — University of Rajasthan
-- **O Level** — NIELIT
-- **CCC (Course on Computer Concepts)** — NIELIT
+- **Master of Computer Applications (MCA)** â€” IGNOU
+- **Bachelor of Science (B.Sc.)** â€” University of Rajasthan
+- **O Level** â€” NIELIT
+- **CCC (Course on Computer Concepts)** â€” NIELIT
 
 ---
 
